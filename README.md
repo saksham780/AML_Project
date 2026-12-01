@@ -1,6 +1,6 @@
-# Student Record Management System
+# Explainable AI (XAI) Using SHAP
 
-DSA project: add, display, search, update, delete and sort student records. Records are kept per browser session and reset on reload.
+Random Forest on the Breast Cancer dataset explained with SHAP (beeswarm, bar, waterfall). Educational demo, not for medical diagnosis.
 
 ## Run locally
 ```
